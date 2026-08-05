@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>햇빛소득마을 참여 안내 | (주)라인이엔지</title>
-<meta name="description" content="행정안전부 햇빛소득마을 선정 공모 안내와 참여 자격, 신청 절차, 지원 혜택을 정리하고 ReSCO 파트너 (주)라인이엔지가 마을의 참여를 돕습니다.">
+<title>햇빛소득마을 이야기 | (주)라인이엔지</title>
+<meta name="description" content="햇빛소득마을이 무엇인지, 우리 마을 주민들에게 어떤 혜택이 있는지, 협동조합은 어떻게 만드는지 쉽게 알려드립니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
@@ -13,32 +13,25 @@
 
 <header>
   <div class="nav">
-    <div class="brand"><span class="dot"></span>(주)라인이엔지</div>
+    <div class="brand"><span class="dot"></span>햇빛소득마을 이야기</div>
     <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
     <nav class="menu" id="menu">
-      <a href="#about">사업 소개</a>
-      <a href="#qualify">참여 자격</a>
-      <a href="#process">신청 절차</a>
-      <a href="#benefit">지원 혜택</a>
-      <a href="#partner">회사 소개</a>
-      <a href="#contact">상담 신청</a>
+      <a href="#what">무엇인가요</a>
+      <a href="#benefit">어떤 혜택이</a>
+      <a href="#coop">협동조합 만들기</a>
+      <a href="#docs">필요한 서류</a>
+      <a href="#process">사업 진행 순서</a>
+      <a href="#contact">상담받기</a>
     </nav>
   </div>
 </header>
 
-<div class="urgent-banner">
-  <div class="wrap urgent-wrap">
-    <span class="urgent-badge">마감 임박</span>
-    <span>2026년도 햇빛소득마을 2차 접수 마감 <b>7월 31일</b> — 지금 상담받고 준비하세요</span>
-  </div>
-</div>
-
 <section class="hero">
   <div class="sun-wrap" aria-hidden="true">
-    <svg viewBox="0 0 220 220" width="220" height="220">
-      <g class="sun-rays" stroke="var(--sun-gold)" stroke-width="6" stroke-linecap="round">
+    <svg viewBox="0 0 220 220" width="200" height="200">
+      <g class="sun-rays" stroke="var(--sun-gold)" stroke-width="7" stroke-linecap="round">
         <line x1="110" y1="14" x2="110" y2="34"/>
         <line x1="110" y1="186" x2="110" y2="206"/>
         <line x1="14" y1="110" x2="34" y2="110"/>
@@ -49,230 +42,258 @@
         <line x1="160" y1="60" x2="174" y2="46"/>
       </g>
       <g class="sun-core">
-        <circle cx="110" cy="110" r="52" fill="var(--sun-gold-soft)"/>
-        <circle cx="110" cy="110" r="40" fill="var(--sun-gold)"/>
+        <circle cx="110" cy="110" r="54" fill="var(--sun-gold-soft)"/>
+        <circle cx="110" cy="110" r="42" fill="var(--sun-gold)"/>
         <path d="M110 78 C122 92 122 108 110 122 C98 108 98 92 110 78 Z" fill="var(--leaf-green)"/>
       </g>
     </svg>
   </div>
 
-  <span class="eyebrow">행정안전부 「햇빛소득마을 선정 공모」 참여 안내</span>
-  <h1>우리 마을도,<br><span>햇빛소득마을</span>이 될 수 있습니다</h1>
+  <h1>우리 마을 햇빛으로,<br><span>매달 소득</span>을 만들어요</h1>
   <p class="lede">
-    태양광 발전 수익을 주민에게 환원하는 정부 지원 사업입니다.
-    협동조합 구성부터 발전소 건설, 인허가까지 — ReSCO 파트너 (주)라인이엔지가
-    처음부터 끝까지 함께합니다.
+    마을 유휴부지에 태양광 발전소를 짓고, 전기를 팔아서 생긴 돈을
+    주민들이 함께 나누는 사업입니다. 어렵지 않습니다. 하나씩 차근차근 알려드릴게요.
   </p>
   <div class="cta-row">
-    <a class="btn primary" href="#contact">무료 상담 신청하기</a>
-    <a class="btn ghost" href="#about">사업 자세히 보기</a>
+    <a class="btn primary" href="#contact">궁금한 점 물어보기</a>
+    <a class="btn ghost" href="#what">무엇인지 보기</a>
   </div>
 </section>
 
-<section class="about reveal" id="about">
+<section class="what reveal" id="what">
   <div class="wrap">
     <div class="sec-head">
-      <div class="tag">ABOUT</div>
-      <h2>햇빛소득마을 사업이란?</h2>
-      <p>행정안전부가 주관하는 주민 주도형 태양광 발전 수익공유 정책 사업입니다.</p>
+      <div class="tag">무엇인가요</div>
+      <h2>햇빛소득마을이란?</h2>
     </div>
-    <div class="about-grid">
-      <div>
-        <p style="margin-bottom:16px; color:#3f4d38;">
-          마을 주민이 협동조합 또는 사회적협동조합을 설립하고, 태양광 발전소를 직접
-          건설·운영하며 여기서 나오는 수익을 마을 복지사업과 주민 소득으로 환원하는
-          사업입니다. 지역 내 에너지 자립 기반을 만들고, 발전 수익을 통해 지역경제
-          활성화를 도모하는 것이 목적이에요.
-        </p>
-        <p style="color:#3f4d38;">
-          2026년도에는 <b>500개 이상</b>의 마을을 선정할 계획이며, 발전소 규모는
-          원칙적으로 <b>300kW~1,000kW</b> 사이입니다. 접수는 1차·2차로 나누어 진행되며,
-          2차 접수 마감은 <b>2026년 7월 31일</b>입니다.
-        </p>
-      </div>
-      <div class="about-card">
-        <ul>
-          <li><span class="num-badge">1</span><div><b>주민 주도</b> — 마을 협동조합이 직접 사업을 운영해요.</div></li>
-          <li><span class="num-badge">2</span><div><b>수익 환원</b> — 발전 수익을 주민 복지·소득으로 되돌려드려요.</div></li>
-          <li><span class="num-badge">3</span><div><b>정부 지원</b> — 금융지원, ESS 설치비, 인허가 신속처리 등을 지원해요.</div></li>
-          <li><span class="num-badge">4</span><div><b>선정 규모</b> — 2026년 전국 500개 이상 마을 선정 예정이에요.</div></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="qualify reveal" id="qualify">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="tag">QUALIFY</div>
-      <h2>우리 마을도 신청할 수 있을까요?</h2>
-      <p>아래 요건을 대략적으로 갖추셨다면 신청 가능성이 있어요. 정확한 진단은 상담을 통해 확인해드립니다.</p>
-    </div>
-    <div class="qualify-grid">
-      <div class="qcard">
-        <div class="qcard-icon">🏘️</div>
-        <h3>참여 대상</h3>
-        <p>사업대상지에 법인 주소를 둔 협동조합 또는 사회적협동조합이 주관하며,
-        관할 기초 지방정부와 협력하여 신청합니다. 하나의 행정리에는 하나의
-        (사회적)협동조합만 신청 가능해요.</p>
-      </div>
-      <div class="qcard">
-        <div class="qcard-icon">👥</div>
-        <h3>조합원·주민 요건</h3>
-        <p>조합원 10인 이상, 발기인 5인 이상 필요. 마을 자치규약에 따른
-        총회 승인과, 자격을 갖춘 주민 <b>70% 이상 동의</b>가 있어야 합니다.</p>
-      </div>
-      <div class="qcard">
-        <div class="qcard-icon">⚡</div>
-        <h3>발전 규모</h3>
-        <p>총 <b>300kW 이상 1,000kW 이하</b>가 원칙이에요. 1,000kW를 초과하는
-        경우 별도 평가위원회를 통해 예외적으로 선정될 수 있습니다.</p>
-      </div>
-      <div class="qcard">
-        <div class="qcard-icon">💰</div>
-        <h3>자기자금</h3>
-        <p>발전사업 허가 취득을 위해 <b>태양광 설치비의 15% 이상</b> 재원을
-        마을 기금, 정책 자금 등을 통해 확보해야 합니다.</p>
-      </div>
-      <div class="qcard">
-        <div class="qcard-icon">🏗️</div>
-        <h3>ReSCO 시공</h3>
-        <p>발전소 건설은 반드시 재생에너지 종합서비스기업(ReSCO)을 통해
-        추진해야 합니다. 저희가 그 역할을 맡아드려요.</p>
-      </div>
-      <div class="qcard">
-        <div class="qcard-icon">📋</div>
-        <h3>기타 준수 사항</h3>
-        <p>저탄소 태양광 모듈 사용, 전기설비 법정안전검사, REMS 연동,
-        선정 후 통합 네트워크 참여 등이 필요합니다.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="process reveal" id="process">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="tag">PROCESS</div>
-      <h2>신청 절차와 일정</h2>
-      <p>공고부터 선정까지, 전체 흐름을 한눈에 확인하세요.</p>
-    </div>
-    <div class="flow">
-      <div class="flow-step"><span>1</span>공고</div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-step"><span>2</span>신청서 접수</div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-step"><span>3</span>참여자격 확인 및 계량평가</div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-step"><span>4</span>사업계획서 평가<br>(필요시 현장평가)</div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-step"><span>5</span>사업대상 선정</div>
-      <div class="flow-arrow">→</div>
-      <div class="flow-step"><span>6</span>선정결과 안내</div>
-    </div>
-
-    <div class="schedule-grid">
-      <div class="schedule-card">
-        <div class="schedule-label">1차 접수 마감</div>
-        <div class="schedule-value">2026. 5. 31.</div>
-      </div>
-      <div class="schedule-card highlight">
-        <div class="schedule-label">2차 접수 마감</div>
-        <div class="schedule-value">2026. 7. 31.</div>
-      </div>
-      <div class="schedule-card">
-        <div class="schedule-label">1차 선정 결과 발표</div>
-        <div class="schedule-value">2026. 7. 31. (예정)</div>
-      </div>
-      <div class="schedule-card">
-        <div class="schedule-label">2차 선정 결과 발표</div>
-        <div class="schedule-value">2026. 9. 30. (예정)</div>
-      </div>
-    </div>
-    <p class="schedule-note">
-      ※ 신청서 접수는 마을 공동체가 사업계획서를 작성하고, 기초 지방정부가 사업계획
-      지원서를 작성하여 공문으로 제출하는 방식이에요. 필요 서류가 많고 절차가
-      까다로운 만큼, 저희와 함께 준비하시면 훨씬 수월합니다.
+    <p class="big-text">
+      마을 주민들이 힘을 합쳐, 마을 회관 지붕이나 놀고 있는 땅, 저수지 같은 곳에
+      태양광 발전소를 짓습니다. 여기서 만든 전기를 한국전력에 팔아서 돈을 법니다.
+      이 돈은 마을 발전과 주민들을 위해 사용됩니다.
     </p>
+    <div class="story-card">
+      <div class="story-tag">실제 사례</div>
+      <h3>여주 구양리 마을 이야기</h3>
+      <p>
+        구양리 마을 주민 70가구, 120여 명이 협동조합을 만들어 마을 공동부지 6곳에
+        태양광 발전소를 지었습니다. 그 결과:
+      </p>
+      <ul class="story-list">
+        <li>매달 <b>약 1,000만 원</b>의 발전 수익이 생겼습니다</li>
+        <li>수익 <b>전부를 마을에 돌려줍니다</b></li>
+        <li>마을버스를 운영하고, 마을 식당에서 <b>무료로 점심</b>을 드립니다</li>
+        <li>학생들에게 <b>장학금</b>을 줍니다</li>
+      </ul>
+    </div>
   </div>
 </section>
 
 <section class="benefit reveal" id="benefit">
   <div class="wrap">
     <div class="sec-head">
-      <div class="tag">BENEFIT</div>
-      <h2>선정되면 이런 지원을 받아요</h2>
-      <p>정부와 지방정부가 함께 마을의 태양광 사업을 뒷받침합니다.</p>
+      <div class="tag">어떤 혜택이</div>
+      <h2>우리 마을엔 어떤 도움이 있나요?</h2>
     </div>
-    <div class="benefit-grid">
-      <div class="benefit-item"><b>금융 지원</b><span>재생에너지 금융지원사업을 통한 태양광 설비 자금 지원</span></div>
-      <div class="benefit-item"><b>REC 가중치</b><span>주민참여 비율에 따라 최대 0.2까지 추가 가중치 부여</span></div>
-      <div class="benefit-item"><b>ESS 설치비 지원</b><span>계통 부족지역 중심으로 태양광 연계 ESS 설치비 지원</span></div>
-      <div class="benefit-item"><b>교육 지원</b><span>마을 리더·주민 대상 사업 개요 및 운영 교육 제공</span></div>
-      <div class="benefit-item"><b>부지 발굴 지원</b><span>지방정부·한국농어촌공사 등과 연계한 유휴부지 발굴</span></div>
-      <div class="benefit-item"><b>인허가 신속처리</b><span>발전사업허가 등 각종 행정절차 신속 지원</span></div>
+    <div class="benefit-list">
+      <div class="benefit-row">
+        <div class="benefit-icon">💰</div>
+        <div><b>발전 수익</b><span>전기를 판 돈이 매달 마을에 들어옵니다. 마을 살림에 쓰거나 주민들께 나눠드릴 수 있습니다.</span></div>
+      </div>
+      <div class="benefit-row">
+        <div class="benefit-icon">🏦</div>
+        <div><b>정부 돈 지원</b><span>태양광을 짓는 비용 중 많은 부분을 정부에서 빌려주거나 도와줍니다. 마을이 다 부담하지 않아도 됩니다.</span></div>
+      </div>
+      <div class="benefit-row">
+        <div class="benefit-icon">🔋</div>
+        <div><b>전기 저장장치 지원</b><span>전기를 저장했다가 필요할 때 팔 수 있는 장치(ESS) 설치비도 지원받을 수 있습니다.</span></div>
+      </div>
+      <div class="benefit-row">
+        <div class="benefit-icon">📚</div>
+        <div><b>교육도 도와드려요</b><span>협동조합이 무엇인지, 어떻게 운영하는지 처음이라 어려우셔도 교육을 받으실 수 있습니다.</span></div>
+      </div>
+      <div class="benefit-row">
+        <div class="benefit-icon">🗺️</div>
+        <div><b>땅 찾는 것도 도와드려요</b><span>어디에 태양광을 지으면 좋을지, 지방정부와 저희가 함께 찾아드립니다.</span></div>
+      </div>
+      <div class="benefit-row">
+        <div class="benefit-icon">📝</div>
+        <div><b>인허가도 빠르게</b><span>복잡한 서류와 허가 절차, 저희가 대신 처리해드립니다.</span></div>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="partner reveal" id="partner">
+<section class="coop reveal" id="coop">
   <div class="wrap">
     <div class="sec-head">
-      <div class="tag">PARTNER</div>
-      <h2>왜 (주)라인이엔지와 함께해야 할까요?</h2>
-      <p>햇빛소득마을 사업은 반드시 ReSCO(재생에너지 종합서비스기업)를 통해 발전소를 건설해야 합니다.</p>
+      <div class="tag">협동조합 만들기</div>
+      <h2>협동조합은 이렇게 만들어요</h2>
+      <p class="sub">어려워 보이지만, 저희가 처음부터 끝까지 함께 도와드립니다.</p>
     </div>
-    <div class="partner-grid">
-      <div class="partner-card">
-        <div class="p-num">01</div>
-        <h3>사업계획서 컨설팅</h3>
-        <p>협동조합 설립부터 사업계획서·지원신청서 작성까지, 평가 기준에 맞춰 함께 준비합니다.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h3>발기인 모으기</h3>
+          <p>협동조합을 만들고 싶어하는 마을 주민 <b>5명 이상</b>이 먼저 모입니다.
+          이분들이 협동조합의 첫 시작을 함께 준비합니다.</p>
+        </div>
       </div>
-      <div class="partner-card">
-        <div class="p-num">02</div>
-        <h3>설계·시공</h3>
-        <p>태양광 발전소 설계부터 저탄소 모듈 선정, 시공까지 시공능력이 검증된 ReSCO가 직접 수행합니다.</p>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h3>정관(규칙) 만들기</h3>
+          <p>협동조합이 어떻게 운영될지 정하는 규칙(정관)을 만듭니다.
+          어렵지 않습니다 — 이미 만들어진 표준 양식을 참고해서 마을에 맞게 고치면 됩니다.</p>
+        </div>
       </div>
-      <div class="partner-card">
-        <div class="p-num">03</div>
-        <h3>인허가·계통 지원</h3>
-        <p>발전사업허가, 전기안전검사, 한전 계통연계 등 복잡한 행정 절차를 대행·지원합니다.</p>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h3>창립총회 열기</h3>
+          <p>주민들이 모여 정관과 임원을 정하는 모임을 엽니다.
+          모임 날짜는 <b>7일 전에</b> 미리 알려드려야 합니다.</p>
+        </div>
       </div>
-      <div class="partner-card">
-        <div class="p-num">04</div>
-        <h3>사후 운영 관리</h3>
-        <p>REMS 연동, 정기검사, PPA·경쟁입찰 대응까지 선정 이후에도 지속적으로 함께합니다.</p>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <h3>설립 신고하기</h3>
+          <p>시청·도청에 협동조합을 만들었다고 신고합니다.
+          필요한 서류는 저희가 챙겨드립니다.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-body">
+          <h3>등기하기</h3>
+          <p>법원 등기소에 협동조합을 정식으로 등록합니다.
+          신고 후 출자금 납입이 끝나면 <b>14일 이내</b>에 진행해야 합니다.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">6</div>
+        <div class="step-body">
+          <h3>사업자 등록하기</h3>
+          <p>세무서에서 사업자 등록을 하면 드디어 협동조합이 정식으로 활동을 시작합니다.</p>
+        </div>
       </div>
     </div>
+    <p class="note-box">
+      💡 <b>참여할 수 있는 분</b>: 우리 마을에 <b>1년 이상 실제로 살고 계신</b> 18세 이상 주민이면
+      누구나 조합원이 되실 수 있습니다. 조합원이 <b>10명 이상</b> 모이면 협동조합을 만들 수 있어요.
+    </p>
+  </div>
+</section>
+
+<section class="docs reveal" id="docs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">필요한 서류</div>
+      <h2>어떤 서류가 필요한가요?</h2>
+      <p class="sub">서류 이름이 낯설게 느껴지셔도 걱정 마세요, 저희가 하나하나 함께 준비해드립니다.</p>
+    </div>
+    <div class="docs-grid">
+      <div class="doc-card">
+        <h3>① 협동조합 신고할 때</h3>
+        <ul>
+          <li>정관</li>
+          <li>설립신고서</li>
+          <li>창립총회 공고문</li>
+          <li>창립총회 회의록</li>
+          <li>임원 명단</li>
+          <li>사업계획서</li>
+          <li>수입·지출 예산서</li>
+          <li>출자 내역서</li>
+          <li>발기인·설립동의자 명부</li>
+          <li>개인정보 동의서</li>
+        </ul>
+      </div>
+      <div class="doc-card">
+        <h3>② 법원에 등기할 때</h3>
+        <ul>
+          <li>등기 신청서</li>
+          <li>정관</li>
+          <li>창립총회 회의록(공증)</li>
+          <li>임원 취임 승낙서</li>
+          <li>임원 인감증명서</li>
+          <li>임원 주민등록등본</li>
+          <li>설립신고 확인증</li>
+          <li>출자금 납입 증명서</li>
+          <li>인감 신고서</li>
+        </ul>
+      </div>
+      <div class="doc-card">
+        <h3>③ 사업자 등록할 때</h3>
+        <ul>
+          <li>사업자 등록 신청서</li>
+          <li>정관 사본</li>
+          <li>사업 허가·신고 필증</li>
+          <li>임대차 계약서 (사업장 임차 시)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note-box">
+      📌 서류가 많아 보이지만, 대부분 <b>저희와 지방정부, 중간지원조직이 함께</b> 만들어드립니다.
+      주민분들은 서명하고 동의해주시는 것이 가장 중요한 역할이에요.
+    </p>
+  </div>
+</section>
+
+<section class="process reveal" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="tag">사업 진행 순서</div>
+      <h2>사업은 이렇게 진행됩니다</h2>
+    </div>
+    <div class="flow">
+      <div class="flow-step"><span>1</span>부지·조합<br>준비하기</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span>2</span>주민 동의<br>받기 (70%)</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span>3</span>정부에<br>신청서 내기</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span>4</span>심사<br>받기</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span>5</span>선정되면<br>공사 시작</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-step"><span>6</span>운영하며<br>수익 나누기</div>
+    </div>
+    <p class="note-box">
+      📅 접수는 보통 <b>1년에 두 차례(상반기·하반기)</b> 진행됩니다. 다음 접수 시기는
+      추후 정부 공고를 통해 정확히 안내될 예정입니다. 협동조합 설립과 서류 준비에는
+      시간이 걸리니, <b>접수 시기와 상관없이 지금부터 미리 준비</b>하시는 것을 권해드립니다.
+      정확한 일정은 관할 면사무소·주민센터 또는 저희에게 문의하시면 바로 안내해드립니다.
+    </p>
   </div>
 </section>
 
 <section class="contact reveal" id="contact">
   <div class="wrap">
-    <h2>우리 마을, 신청 가능한지 상담받아보세요</h2>
+    <h2>궁금하신 점, 편하게 물어보세요</h2>
     <p class="lede">
-      마을 상황에 맞는 참여 가능 여부부터 사업계획서 준비까지, (주)라인이엔지가 무료로 상담해드립니다.
+      우리 마을이 신청할 수 있는지, 무엇부터 준비하면 좋을지 (주)라인이엔지가
+      전화로 쉽게 설명해드립니다. 전남·광주 지역은 직접 찾아뵙고 상담도 가능합니다.
     </p>
     <div class="contact-grid">
       <div class="contact-card">
         <div class="label">전화</div>
-        <div class="value">[010-7226-2281]</div>
+        <div class="value">010-7226-2281</div>
       </div>
       <div class="contact-card">
         <div class="label">이메일</div>
-        <div class="value">[jh70258@hanmail.net]</div>
+        <div class="value">jh70258@hanmail.net</div>
       </div>
       <div class="contact-card">
-        <div class="label">주소</div>
-        <div class="value">[전남광주통합특별시 광양시 옥곡면 강변로 454]</div>
+        <div class="label">방문 상담 가능 지역</div>
+        <div class="value">전남 · 광주 지역</div>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  © 2026 (주)라인이엔지. All rights reserved. · 본 페이지는 행정안전부 「2026년도 햇빛소득마을 선정 공모」 공고를 바탕으로 제작되었습니다.
+  © 2026 (주)라인이엔지. All rights reserved. · 이 페이지는 행정안전부 햇빛소득마을 안내문을 바탕으로 쉽게 정리한 내용입니다.
 </footer>
 
 <script src="script.js"></script>
